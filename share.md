@@ -1,0 +1,24 @@
+### Public share
+
+- 2026 QECON [From Vibe Coding to Spec Driven：CodeWave SDD Intelligent Software Factory: Reflections and Practice](https://www.qecon.com.cn/Spec-Driven_Development-SH2026) 
+- 2026 GOPS [From Vibe Coding to Spec Driven：CodeWave SDD Intelligent Software Factory: Reflections and Practice](https://www.bagevent.com/event/gopsbeijing) 
+- 2026 Qcon [From Vibe Coding to Spec Driven：CodeWave SDD Intelligent Software Factory: Reflections and Practice](https://qcon.infoq.cn/2026/beijing/presentation/6938) 
+- 2025 CSDI [From Workflow to Autonomous Decision-Making: Building End-to-End Enterprise-Grade Autonomous Agents](https://www.csdisummit.com/?aId=1840630&) 
+- 2025 Qcon [From Demonstrable to Deliverable - NetEase CodeWave AIGC Commercial Implementation Practice](https://qcon.infoq.cn/2025/beijing/presentation/6295) 
+- 2025 D2 [A low-code development platform deeply integrated with AI](https://d2.alibabatech.com/) 
+- 2024 ArchSummit [AI Transformation of Low-Code Platforms - CodeWave's Intelligent Practice](https://b.geekbang.org/mall/events/archsummit/2024/shenzhen/presentation/5907) 
+- 2024 QCON [Intelligent Development Platform: The AI-Driven Path of Traditional Low-Code](https://qcon.infoq.cn/2024/beijing/presentation/5891) 
+- 2024 LOWCODE Conf [CodeWave: Building an AI-friendly Low-Code Platform](https://mp.weixin.qq.com/s/nLDjN5luEQyDEH5mDLoaYQ) 
+- 2023 ZTUP [Build new productivity drivers of AI+lowcode](https://ztup.msup.com.cn/2023sh/course?id=17128) 
+- 2023 ArchSummit [GPT accelerated LowCode development](https://archsummit.infoq.cn/2023/shenzhen/presentation/5356) best presentation award
+- 2023 GIAC [GPT X Lowcode best practise](https://giac.msup.com.cn/2023sz/course?id=16993) top1 presentation award
+- 2022 ZaoZaoLiao [Overview of Visual Channel Theory and Practice of Enhanced Analysis Techniques in Visualization](https://www.zaozao.run/video/c54/c54-1)
+- 2022 ZaoZaoLiao [From Interface to Logic: Reflections and Practices on Low-Code Logic Orchestration](https://www.zaozao.run/video/c49/c49-1)
+- 2022 GIAC [Logic lowcode programming best practise](https://giac.msup.com.cn/course?id=16091)
+- 2018 imweb [Fragile Node.js](http://2017.imweb.io/)
+- 2017 GIAC [Bpmn based front-end architecture and devops](https://doc.huodongjia.com/detail-6747.html)
+- 2013 NYC open meetup [New York Subway data visualization](http://www.meetup.com/NYC-Open-Data/events/137298432/)
+- 2013 webrebuild [step into data visualization](https://www.56.com/u73/v_MTAwMjEyODc4.html)
+- 2012 w3cplus YY public share [F2e auto test tools](https://speakerdeck.com/w3cplus/qian-duan-zi-dong-hua-gong-ju-tan-suo)
+- 2012 w3cplus YY public share [Advanced Web animation](https://speakerdeck.com/w3cplus/la-fei-er-rang-svgzai-fei-hui)
+- 2012 w3cplus YY public share [Step into RaphaelJs](https://speakerdeck.com/w3cplus/la-fei-er-rang-svgzai-fei-hui)
